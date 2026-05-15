@@ -13,7 +13,7 @@ export default function Work() {
         Funnels I've shipped recently.
       </h1>
       <p className="mt-4 max-w-[640px] text-muted">
-        Five engagements across SaaS, AI, consumer, nonprofit, and DTC. Each case
+        Four engagements across SaaS, AI, consumer, and DTC. Each case
         study includes the funnel, the copy, the creatives, and the before/after
         numbers.
       </p>

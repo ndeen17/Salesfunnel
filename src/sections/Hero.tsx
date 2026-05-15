@@ -57,19 +57,12 @@ export default function Hero() {
           >
             Reeka
           </Link>
-          ,{' '}
+          , and{' '}
           <Link
             to="/work/oruko-mi"
             className="font-medium text-ink underline decoration-hairline underline-offset-4 transition hover:decoration-ink"
           >
             Orukọ-mi
-          </Link>
-          , and{' '}
-          <Link
-            to="/work/deception-detection"
-            className="font-medium text-ink underline decoration-hairline underline-offset-4 transition hover:decoration-ink"
-          >
-            Pathfinders for Hope
           </Link>
           .
         </p>

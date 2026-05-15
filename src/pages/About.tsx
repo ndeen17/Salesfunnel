@@ -12,7 +12,7 @@ export default function About() {
         <p>
           I'm Nurudeen Yusuf, based in Abuja, Nigeria. I help product teams turn
           cold traffic into customers — across AI products, SaaS, consumer apps,
-          nonprofits, and DTC brands.
+          and DTC brands.
         </p>
         <p>
           I started as a software engineer building scalable backend systems and
@@ -25,7 +25,7 @@ export default function About() {
           My obsession is the seam between <span className="text-ink">words</span>{' '}
           and <span className="text-ink">numbers</span>: the line of copy that
           moves CVR 38%, the offer that doubles AOV, the ad angle that drops CAC
-          by half. Five funnels shipped — SaaS, AI, consumer, nonprofit, DTC —
+          by half. Four funnels shipped — SaaS, AI, consumer, DTC —
           and the dashboards behind every one of them.
         </p>
         <p>
@@ -68,13 +68,6 @@ export default function About() {
             <div>
               <p className="font-medium text-ink">Sales funnel strategist · Orukọ-mi</p>
               <p className="text-sm text-muted">Viral capture loop · 5-email series · 24k newsletter subs</p>
-            </div>
-            <span className="font-mono text-xs text-muted">2026</span>
-          </li>
-          <li className="flex items-baseline justify-between gap-6 py-4">
-            <div>
-              <p className="font-medium text-ink">Sales funnel strategist · Pathfinders for Hope</p>
-              <p className="text-sm text-muted">Donor + applicant intake funnel · AI scoring · applications +3.1x</p>
             </div>
             <span className="font-mono text-xs text-muted">2026</span>
           </li>

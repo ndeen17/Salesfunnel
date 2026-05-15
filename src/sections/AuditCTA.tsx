@@ -16,7 +16,7 @@ export default function AuditCTA() {
           Free 20-minute funnel audit — for any product.
         </h2>
         <p className="mt-3 max-w-[560px] text-muted">
-          SaaS, AI, consumer, DTC, or nonprofit. No fluff, no slide deck. Just a
+          SaaS, AI, consumer, or DTC. No fluff, no slide deck. Just a
           working document and a Loom you can forward to your team.
         </p>
 

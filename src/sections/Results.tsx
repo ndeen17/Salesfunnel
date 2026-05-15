@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 
 const tiles = [
-  { label: 'Funnels shipped', value: '5', note: 'across SaaS, AI, DTC, nonprofit' },
+  { label: 'Funnels shipped', value: '4', note: 'across SaaS, AI, consumer, DTC' },
   { label: 'Avg CVR lift', value: '+147%', note: 'on cold traffic' },
   { label: 'Users in funnels', value: '+180k', note: 'in the last 12 months' },
   { label: 'Emails written', value: '94', note: 'across 23 lifecycle flows' },

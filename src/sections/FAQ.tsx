@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'What kinds of businesses do you work with?',
-    a: 'AI products, SaaS (B2C and B2B), consumer apps, nonprofits, and DTC brands including supplements. The common thread is a clear offer and a willingness to run tests. I\'ve shipped funnels for an AI career platform (Artemis Hiring), a PropTech OS (Reeka), a viral consumer AI (Orukọ-mi), a transitional-housing nonprofit (Pathfinders for Hope), and three DTC supplement brands.',
+    a: 'AI products, SaaS (B2C and B2B), consumer apps, and DTC brands including supplements. The common thread is a clear offer and a willingness to run tests. I\'ve shipped funnels for an AI career platform (Artemis Hiring), a PropTech OS (Reeka), a viral consumer AI (Orukọ-mi), and three DTC supplement brands.',
   },
   {
     q: 'Will you sign an exclusivity clause?',
